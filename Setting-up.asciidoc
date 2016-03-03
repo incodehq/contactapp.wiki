@@ -1,0 +1,25 @@
+
+===== Clone the repository
+[source, bash]
+----
+git clone git@github.com:incodehq/contactapp.git
+----
+
+===== Frontend setup
+[source, bash]
+----
+cd contactapp/frontend
+npm install -g cordova ionic gulp
+npm install gulp gulp-util bower gulp-concat gulp-sass gulp-minify-css gulp-rename shelljs gulp-tsc
+----
+
+You can test if everything went right by running:
+
+[source, bash]
+----
+ionic serve --lab
+----
+
+===== Backend setup
+
+Open up IntelliJ and import the maven project found in backend.
