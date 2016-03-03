@@ -1,0 +1,67 @@
+== Publishing/Releasing
+
+=== App Store
+
+===== Inside the Developer Member Center:
+
+Certificates, Identifiers and Profiles -> Identifiers -> +++
+
+Add the specifications of your App. Be sure that the Bundle ID matches the one of the app you wish to upload.
+
+Click Continue, then Submit.
+
+Certificates, Identifiers and Profiles -> Provisioning Profiles -> +++
+
+Select App Store Distribution as the type and click Continue.
+
+Select the correct App ID (i.e. the one you just created) from the drop down list and click Continue.
+
+Select the App Store Distribution certificate in your account and click Continue.
+
+Add a name for your Provisioning Profile and click Generate.
+
+Download and open your newly created Provisioning Profile.
+
+===== Inside the Xcode project:
+
+Product -> Archive
+
+When it's archived click Upload to App Store on the archive.
+
+Select your Development team from the drop down menu and click Choose.
+
+With the correct Provisioning Profile selected, click Upload.
+
+It will now upload the archive to iTunes Connect, from where it can be further configured for publishing.
+
+=== Google Play
+
+per http://ionicframework.com/docs/guide/publishing.html
+
+
+[source,bash]
+----
+(sudo) cordova build --release android
+----
+
+
+[source,bash]
+----
+mkdir keystore
+$JAVA_HOME/bin/keytool -genkey -v -keystore keystore/my-release-key.keystore -alias alias_name -keyalg RSA -keysize 2048 -validity 10000
+----
+
+[source,bash]
+----
+$JAVA_HOME/bin/jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore keystore/my-release-key.keystore platforms/android/build/outputs/apk/android-release-unsigned.apk alias_name
+----
+
+zip align:
+
+[source,bash]
+----
+cd platforms/android/build/outputs/apk/
+$ANDROID_HOME/build-tools/23.0.2/zipalign -v 4 android-release-unsigned.apk ecp-contactapp.apk
+----
+
+You can now upload the newly created ecp-contactapp.apk to the Google Play Developer Console where it can be further configured for publishing.
