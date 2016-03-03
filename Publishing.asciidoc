@@ -1,5 +1,3 @@
-== Publishing/Releasing
-
 === App Store
 
 ===== Inside the Developer Member Center:
