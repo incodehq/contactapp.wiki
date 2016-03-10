@@ -1,5 +1,5 @@
 === iOS
-====== If you have not added the platform before:
+===== If you have not added the platform before:
 Might require sudo, depending on the owner of Cordova:
 [source, bash]
 ----
@@ -12,7 +12,7 @@ If it does require sudo, you need to chown the platforms directory.
 sudo chown -R `whoami` platforms
 ----
 
-====== If you have added the platform before and want to update your changes:
+===== If you have added the platform before and want to update your changes:
 
 Might require sudo, depending on the owner of Cordova:
 [source, bash]
@@ -44,7 +44,7 @@ per http://ionicframework.com/docs/guide/installation.html
 
 per http://ionicframework.com/docs/cli/run.html
 
-====== If you have not added the platform before:
+===== If you have not added the platform before:
 Might require sudo, depending on the owner of Cordova:
 [source, bash]
 ----
@@ -57,7 +57,7 @@ If it does require sudo, you need to chown the platforms directory.
 sudo chown -R `whoami` platforms
 ----
 
-====== If you have added the platform before and want to update your changes:
+===== If you have added the platform before and want to update your changes:
 
 Might require sudo, depending on the owner of Cordova:
 [source, bash]
