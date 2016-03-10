@@ -21,7 +21,9 @@ ionic prepare ios
 ----
 
 Next, open up Xcode and open the Project:
-contactapp-path/frontend/platforms/ios/ecp-contactapp.xcodeproj
+contactapp-path/frontend/platforms/ios/ECP.xcodeproj
+
+It will generate a few warnings about app icons on build, so you will have to add the iPad Pro (83.5@2x) icon manually and delete the Icon-file entry in ECP-Info.plist. This is a bug in the current version of Cordova (6.0.0) but it is already fixed in the repository, and will be fixed in the next release. 
 
 Inside Xcode, select the correct build destination (Emulator or a connected debugging device) and run: 
 
