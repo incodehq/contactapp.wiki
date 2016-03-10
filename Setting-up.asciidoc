@@ -18,7 +18,7 @@ npm install -g ionic
 npm install -g cordova
 ----
 
-* Install gulp and typescript+
+* Install gulp and typescript +
 +
 [source,bash]
 ----
