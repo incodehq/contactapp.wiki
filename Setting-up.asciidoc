@@ -1,15 +1,58 @@
+=== Prerequisites
 
-===== Clone the repository
+Per http://ionicframework.com/getting-started/
+
+* Install https://nodejs.org[Node.js]
+
+* Install https://www.npmjs.com/package/ionic[Ionic command line tools] +
++
+[source,bash]
+----
+npm install -g ionic
+----
+
+* Install/upgrade cordova +
++
+[source,bash]
+----
+npm install -g cordova
+----
+
+* Install gulp and typescript+
++
+[source,bash]
+----
+npm install -g gulp
+npm install -g typescript
+----
+
+Sanity check: `tsc -v` should return v1.8.7 (or thereabouts)
+
+=== Example app
+
+Used as the basis for our front-end app.
+
+Per: http://blog.ionic.io/ionic-and-typescript-part-3/
+
+[source,bash]
+----
+npm install
+npm install tsd -g
+tsd install
+----
+
+=== Setting up the frontend and backend:
+
+==== Clone the repository
 [source, bash]
 ----
 git clone git@github.com:incodehq/contactapp.git
 ----
 
-===== Frontend setup
+==== Frontend setup
 [source, bash]
 ----
 cd contactapp/frontend
-npm install -g cordova ionic gulp
 npm install gulp gulp-util bower gulp-concat gulp-sass gulp-minify-css gulp-rename shelljs gulp-tsc
 ----
 
@@ -20,6 +63,6 @@ You can test if everything went right by running:
 ionic serve --lab
 ----
 
-===== Backend setup
+==== Backend setup
 
 Open up IntelliJ and import the maven project found in backend.
