@@ -49,9 +49,11 @@ mkdir keystore
 $JAVA_HOME/bin/keytool -genkey -v -keystore keystore/my-release-key.keystore -alias alias_name -keyalg RSA -keysize 2048 -validity 10000
 ----
 
+Make sure $JAVA_HOME/bin/jarsigner and $ANDROID_HOME/build-tools/23.0.2/zipalign are added to your $PATH (or run them from their location)
+
 [source,bash]
 ----
-$JAVA_HOME/bin/jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore keystore/my-release-key.keystore platforms/android/build/outputs/apk/android-release-unsigned.apk alias_name
+jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore keystore/my-release-key.keystore platforms/android/build/outputs/apk/android-release-unsigned.apk alias_name
 ----
 
 zip align:
@@ -59,7 +61,7 @@ zip align:
 [source,bash]
 ----
 cd platforms/android/build/outputs/apk/
-$ANDROID_HOME/build-tools/23.0.2/zipalign -v 4 android-release-unsigned.apk ecp-contactapp.apk
+zipalign -v 4 android-release-unsigned.apk ecp-contactapp.apk
 ----
 
 You can now upload the newly created ecp-contactapp.apk to the Google Play Developer Console where it can be further configured for publishing.
