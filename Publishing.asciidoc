@@ -1,6 +1,6 @@
-=== App Store
+== App Store
 
-===== Inside the Developer Member Center:
+==== Inside the Developer Member Center:
 
 Certificates, Identifiers and Profiles -> Identifiers -> +++
 
@@ -20,7 +20,7 @@ Add a name for your Provisioning Profile and click Generate.
 
 Download and open your newly created Provisioning Profile.
 
-===== Inside the Xcode project:
+==== Inside the Xcode project:
 
 Product -> Archive
 
@@ -32,36 +32,31 @@ With the correct Provisioning Profile selected, click Upload.
 
 It will now upload the archive to iTunes Connect, from where it can be further configured for publishing.
 
-=== Google Play
+== Google Play Store
 
-per http://ionicframework.com/docs/guide/publishing.html
-
-
+Might require sudo, depending on the owner of Cordova
 [source,bash]
 ----
-(sudo) cordova build --release android
+cordova build --release android
 ----
 
+Make sure $JAVA_HOME/bin/jarsigner, $ANDROID_HOME/build-tools/23.0.2/zipalign, and $JAVA_HOME/bin/keytool are added to your $PATH (or run them from their location).
 
 [source,bash]
 ----
 mkdir keystore
-$JAVA_HOME/bin/keytool -genkey -v -keystore keystore/my-release-key.keystore -alias alias_name -keyalg RSA -keysize 2048 -validity 10000
+keytool -genkey -v -keystore keystore/my-release-key.keystore -alias alias_name -keyalg RSA -keysize 2048 -validity 10000
 ----
-
-Make sure $JAVA_HOME/bin/jarsigner and $ANDROID_HOME/build-tools/23.0.2/zipalign are added to your $PATH (or run them from their location)
 
 [source,bash]
 ----
 jarsigner -verbose -sigalg SHA1withRSA -digestalg SHA1 -keystore keystore/my-release-key.keystore platforms/android/build/outputs/apk/android-release-unsigned.apk alias_name
 ----
 
-zip align:
-
 [source,bash]
 ----
 cd platforms/android/build/outputs/apk/
-zipalign -v 4 android-release-unsigned.apk ecp-contactapp.apk
+zipalign -v 4 android-release-unsigned.apk contactapp.apk
 ----
 
-You can now upload the newly created ecp-contactapp.apk to the Google Play Developer Console where it can be further configured for publishing.
+You can now upload the newly created contactapp.apk to the Google Play Developer Console where it can be further configured for publishing.
