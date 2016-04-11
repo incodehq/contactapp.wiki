@@ -26,20 +26,7 @@ npm install -g gulp
 npm install -g typescript
 ----
 
-Sanity check: `tsc -v` should return v1.8.7 (or thereabouts)
-
-=== Example app
-
-Used as the basis for our front-end app.
-
-Per: http://blog.ionic.io/ionic-and-typescript-part-3/
-
-[source,bash]
-----
-npm install
-npm install tsd -g
-tsd install
-----
+Sanity check: `tsc -v` should return v1.8.9 (or thereabouts)
 
 === Setting up the frontend and backend:
 
