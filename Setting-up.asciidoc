@@ -1,4 +1,4 @@
-=== Prerequisites
+== Prerequisites
 
 Per http://ionicframework.com/getting-started/
 
@@ -28,7 +28,7 @@ npm install -g typescript
 
 Sanity check: `tsc -v` should return v1.8.9 (or thereabouts)
 
-=== Setting up the frontend and backend:
+== Setting up the frontend and backend:
 
 ==== Clone the repository
 [source, bash]
@@ -52,4 +52,4 @@ ionic serve --lab
 
 ==== Backend setup
 
-Open up IntelliJ and import the maven project found in backend.
+Open the backend maven project in your favourite IDE.
