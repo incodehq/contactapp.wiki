@@ -1,0 +1,55 @@
+== iOS
+===== If you have not added the platform before:
+Might require sudo, depending on the owner of Cordova:
+[source, bash]
+----
+ionic platform add ios
+----
+
+If it does require sudo, you need to chown the platforms directory.
+[source, bash]
+----
+sudo chown -R `whoami` platforms
+----
+
+===== If you have added the platform before and want to update your changes:
+
+Might require sudo, depending on the owner of Cordova:
+[source, bash]
+----
+ionic prepare ios
+----
+
+Next, open up Xcode and open the Project: contactapp-path/frontend/platforms/ios/ECP.xcodeproj
+
+* Product -> Clean (Cmd + Shift + K)
+* Product -> Build (Cmd + B)
+
+== Android
+
+===== If you have not added the platform before:
+Might require sudo, depending on the owner of Cordova:
+[source, bash]
+----
+ionic platform add android
+----
+
+If it does require sudo, you need to chown the platforms directory.
+[source, bash]
+----
+sudo chown -R `whoami` platforms
+----
+
+===== If you have added the platform before and want to update your changes:
+
+Might require sudo, depending on the owner of Cordova:
+[source, bash]
+----
+ionic prepare android
+----
+
+Next, build the prepared project using:
+[source,bash]
+----
+ionic build android
+----
