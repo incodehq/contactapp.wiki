@@ -1,0 +1,35 @@
+== iOS
+Follow the link:https://github.com/incodehq/contactapp/wiki[Build Instructions] for iOS
+
+Inside Xcode, select the correct build destination (Emulator or a connected debugging device) and run: 
+
+* Product -> Run (Cmd + R)
+
+== Android
+Follow the link:https://github.com/incodehq/contactapp/wiki[Build Instructions] for Android
+
+* install link:http://ant.apache.org/[Apache Ant]
+* install link:http://developer.android.com/sdk/index.html#downloads[Android SDK or Android Studio]
+
+Assuming the installed command line tools
+
+* using Android SDK Manager
+  * install platform-tools
+* update `$ANDROID_HOME` to the correct location
+* update `$PATH` to include `$ANDROID_HOME/tools` and `$ANDROID_HOME/platform-tools`
+
+To emulate, you will need an emulator image (avd). 
+There are several guides to find on the internet to obtain one. Alternatively, you could use link:http://developer.android.com/sdk/index.html[Android Studio].
+
+Add the Cordova Whitelist plugin
+[source,bash]
+----
+ionic plugin add https://github.com/apache/cordova-plugin-whitelist.git
+----
+
+[source,bash]
+----
+ionic run android
+----
+
+For debugging, use the link:https://developers.google.com/chrome-developer-tools/docs/remote-debugging[adb extension for Chrome]
