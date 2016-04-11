@@ -1,0 +1,25 @@
+== Using Ionic View
+
+[source,bash]
+----
+ionic upload --note "message"
+----
+
+generates an output such as:
+
+[source,bash]
+----
+Email: john@acme.com
+Password: XXXXXXXXXXXXX
+Logged in! :)
+Uploading app....
+Saved app_id, writing to ionic.io.bundle.min.js...
+Successfully uploaded (123d567f)
+----
+
+Where the last number is the app code.
+
+The tester can then download the Ionic View app for link:https://itunes.apple.com/us/app/ionic-view/id849930087[iOS] or link:https://play.google.com/store/apps/details?id=com.ionic.viewapp[Android] and enter this code to test the up to date app inside Ionic View.
+
+== Using the Store specific services
+Both the link:https://developer.apple.com/testflight/[App Store] and the link:https://support.google.com/googleplay/android-developer/answer/3131213[Google Play Store] have guides for testing the app through their channels.
