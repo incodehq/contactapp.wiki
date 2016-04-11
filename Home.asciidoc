@@ -1,0 +1,10 @@
+This is a contact management app made specifically for link:http://eurocommercial.com[Eurocommercial].
+For the backend it uses an link:https://isis.apache.org/[Apache Isis] application surfacing a REST API.
+For the frontend it uses an link:http://ionicframework.com/[Ionic]/link:https://angularjs.org/[Angular] application using Typescript.
+
+== Resources
+* link:https://github.com/incodehq/contactapp/wiki/Setting-up[Setting up]
+* link:https://github.com/incodehq/contactapp/wiki/Building[Building]
+* link:https://github.com/incodehq/contactapp/wiki/Frontend-testing[Frontend testing]
+* link:https://github.com/incodehq/contactapp/wiki/Remote-testing[Remote testing]
+* link:https://github.com/incodehq/contactapp/wiki/Publishing[Publishing]
