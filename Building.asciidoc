@@ -49,7 +49,30 @@ ionic prepare android
 ----
 
 Next, build the prepared project using:
-[source,bash]
+[source, bash]
 ----
 ionic build android
 ----
+
+== Backend app
+
+==== Using maven
+[source, bash]
+----
+mvn clean install
+----
+
+==== Using IntelliJ IDEA
+
+* Add and run a new Application Configuration, configured as follows:
+
+image:https://i.imgur.com/qh6LDZE.png[width="600"]
+
+Available AppManifests:
+
+`org.incode.eurocommercial.contactapp.app.ContactAppAppManifest`
+`org.incode.eurocommercial.contactapp.app.ContactAppAppManifestWithFixtures`
+`org.incode.eurocommercial.contactapp.app.ContactAppAppManifestWithFixturesBypassSecurity`
+
+Note: this configuration also runs the app and hosts it at localhost:8080. +
+If you only wish to build it, use `org.apache.isis.Dummy` in the place of `org.apache.isis.WebServer`
