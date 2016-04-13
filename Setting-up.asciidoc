@@ -1,6 +1,6 @@
 == Prerequisites
 
-Per http://ionicframework.com/getting-started/
+==== Frontend
 
 * Install https://nodejs.org[Node.js]
 
@@ -27,6 +27,12 @@ npm install -g typescript
 ----
 
 Sanity check: `tsc -v` should return v1.8.9 (or thereabouts)
+
+==== Backend
+
+The backend application runs on Java and is built using https://maven.apache.org/[Maven]. The source code is managed using https://help.github.com/articles/set-up-git/[Git] and is held on https://github.com/[GitHub].
+
+If you don't already have them installed, install Java (JDK 8 or later), Maven (3.3.9 or later) and Git.
 
 == Setting up the frontend and backend:
 
