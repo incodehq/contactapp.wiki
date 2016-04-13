@@ -34,7 +34,7 @@ The backend application runs on Java and is built using https://maven.apache.org
 
 If you don't already have them installed, install Java (JDK 8 or later), Maven (3.3.9 or later) and Git.
 
-== Setting up the frontend and backend:
+== Setting up the frontend and backend
 
 ==== Clone the repository
 [source, bash]
@@ -58,4 +58,6 @@ ionic serve --lab
 
 ==== Backend setup
 
-Open the backend maven project in your favourite IDE.
+* Follow the Apache Isis instructions on link:https://isis.apache.org/guides/dg.html#2.1.-developing-using-intellij-idea[setting up your IDE]
+* Install the link:https://plugins.jetbrains.com/plugin/6317[Lombok Plugin] for IntelliJ IDEA
+* Open the backend maven project in link:https://www.jetbrains.com/idea/[your favourite IDE]
