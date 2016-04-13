@@ -66,7 +66,7 @@ mvn clean install
 
 * Add and run a new Application Configuration, configured as follows:
 
-image:https://i.imgur.com/qh6LDZE.png[width="600"]
+image:https://i.imgur.com/qh6LDZE.png[link=https://i.imgur.com/qh6LDZE.png, width="600"]
 
 Available AppManifests:
 
