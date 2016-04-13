@@ -1,0 +1,8 @@
+== WebApp testing
+* Follow the IntelliJ section in the link:https://github.com/incodehq/contactapp/wiki/Building[Build Instructions]
+* Navigate to localhost:8080 and test away
+
+== Automated testing
+* Run `mvn clean install` in the backend directory to run all automated tests
+
+This runs all unit tests found in link:https://github.com/incodehq/contactapp/tree/master/backend/dom/src/test[backend/dom/src/test] and all integration tests found in link:https://github.com/incodehq/contactapp/tree/master/backend/integtests[backend/integtests]
