@@ -17,6 +17,7 @@ Currently we have CI on cloudbees, but we intend to move to on-premise Jenkins 2
 * enhance JenkinsFile to archive binary artifacts off to Nexus
    * for contactapp, this is just the WAR file
    * for addons, there will be both the JAR file(s) from the `dom` or `cpt` module, and also the WAR file demoing the feature
+   * should use fingerprinting for traceability (?)
 * extend the pipeline to deploy to the dev node, obtaining the artifact from Nexus
 
 ### Database migrations
