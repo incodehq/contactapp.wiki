@@ -8,6 +8,7 @@ Currently we have CI on cloudbees, but we intend to move to on-premise Jenkins 2
 * the Docker image should be built from a [Dockerfile](https://jenkins.io/doc/book/pipeline-as-code/) specifying just Tomcat 8 + Java 8. 
 * the build process that creates the Docker image should explode the WAR file, and not copy over the WAR. Ideally these files should be read-only
 * for externalizing configuration, develop an ENTRYPOINT script that gather up all the command line arguments passed to `docker run` and copy them into a new `WEB-INF/overrides.properties` file; Apache Isis will be enhanced to pick this up if present
+   * see [Dockerfile best practices](https://docs.docker.com/engine/userguide/eng-image/dockerfile_best-practices/), in particular the section on ENTRYPOINT (in combination with CMD)
 
 ### CI
 * install Jenkins 2.0
