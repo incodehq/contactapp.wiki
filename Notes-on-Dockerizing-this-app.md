@@ -15,17 +15,17 @@ Currently we have CI on cloudbees, but we intend to move to on-premise Jenkins 2
 * use mvn to generate the WAR, then use the appropriate Docker plugin for Jenkins to spit out the Docker image.
 * install Nexus 3.0
 * enhance JenkinsFile to archive binary artifacts off to Nexus
-** for contactapp, this is just the WAR file
-** for addons, there will be both the JAR file(s) from the `dom` or `cpt` module, and also the WAR file demoing the feature
+   * for contactapp, this is just the WAR file
+   * for addons, there will be both the JAR file(s) from the `dom` or `cpt` module, and also the WAR file demoing the feature
 * extend the pipeline to deploy to the dev node, obtaining the artifact from Nexus
 
 ### Database migrations
 * obtain an obfuscated copy of production data
-** perhaps need a pipeline for this, to run daily
-** need to see if there are any tools that can be used for obfuscating, eg [dataveil](http://www.dataveil.com/) or even just [SQL Server 2016 data masking](https://devjef.wordpress.com/2015/07/20/obfuscating-your-data-with-sql-server-2016-dynamic-data-masking/)
+   * perhaps need a pipeline for this, to run daily
+   * need to see if there are any tools that can be used for obfuscating, eg [dataveil](http://www.dataveil.com/) or even just [SQL Server 2016 data masking](https://devjef.wordpress.com/2015/07/20/obfuscating-your-data-with-sql-server-2016-dynamic-data-masking/)
 * deploy obfuscated prod data to dev node
 * when app is deployed, should automatically run any migration scripts
-** roll-our-own, or evaluate using a tool such as [flyway](https://flywaydb.org/)
+   * roll-our-own, or evaluate using a tool such as [flyway](https://flywaydb.org/)
 
 ### Orchestration
 For production, we need to decide how we will orchestrate docker containers (for webapp itself, possibly also for DB and NGinx etc).  Options include [dcos](https://dcos.io/), [kubernetes](http://kubernetes.io/), [docker swarm](https://docs.docker.com/swarm/).
